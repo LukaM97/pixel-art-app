@@ -14,20 +14,19 @@ const router = createRouter({
       name: 'Home',
       component: HomePage 
     },
-    {
+     {
       path: '/gallery',         
       name: 'Gallery',
-      component: HomePage 
+      component: GalleryPage 
+    },
+    { path: '/draw/:pictureId?', 
+      name: 'Draw', 
+      component: DrawPage 
     },
     {
       path: '/new',         
       name: 'New',
       component: DrawPage 
-    },
-    {
-      path: '/gallery',         
-      name: 'Gallery',
-      component: GalleryPage 
     },
     {
       path: '/login',         
